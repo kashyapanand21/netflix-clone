@@ -1,11 +1,318 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Netflix-Clone</title>
+    <link rel="stylesheet" href="styleFlex.css">
 </head>
+
 <body>
-    
+    <div class="main">
+        <nav>
+            <span>
+                <svg viewBox="0 0 111 30" version="1.1" xmlns="http://www.w3.org/2000/svg"
+                    xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img"
+                    class="default-ltr-iqcdef-cache-17hp4kx e38gzvf2">
+                    <g>
+                        <path
+                            d="M105.06233,14.2806261 L110.999156,30 C109.249227,29.7497422 107.500234,29.4366857 105.718437,29.1554972 L102.374168,20.4686475 L98.9371075,28.4375293 C97.2499766,28.1563408 95.5928391,28.061674 93.9057081,27.8432843 L99.9372012,14.0931671 L94.4680851,-5.68434189e-14 L99.5313525,-5.68434189e-14 L102.593495,7.87421502 L105.874965,-5.68434189e-14 L110.999156,-5.68434189e-14 L105.06233,14.2806261 Z M90.4686475,-5.68434189e-14 L85.8749649,-5.68434189e-14 L85.8749649,27.2499766 C87.3746368,27.3437061 88.9371075,27.4055675 90.4686475,27.5930265 L90.4686475,-5.68434189e-14 Z M81.9055207,26.93692 C77.7186241,26.6557316 73.5307901,26.4064111 69.250164,26.3117443 L69.250164,-5.68434189e-14 L73.9366389,-5.68434189e-14 L73.9366389,21.8745899 C76.6248008,21.9373887 79.3120255,22.1557784 81.9055207,22.2804387 L81.9055207,26.93692 Z M64.2496954,10.6561065 L64.2496954,15.3435186 L57.8442216,15.3435186 L57.8442216,25.9996251 L53.2186709,25.9996251 L53.2186709,-5.68434189e-14 L66.3436123,-5.68434189e-14 L66.3436123,4.68741213 L57.8442216,4.68741213 L57.8442216,10.6561065 L64.2496954,10.6561065 Z M45.3435186,4.68741213 L45.3435186,26.2498828 C43.7810479,26.2498828 42.1876465,26.2498828 40.6561065,26.3117443 L40.6561065,4.68741213 L35.8121661,4.68741213 L35.8121661,-5.68434189e-14 L50.2183897,-5.68434189e-14 L50.2183897,4.68741213 L45.3435186,4.68741213 Z M30.749836,15.5928391 C28.687787,15.5928391 26.2498828,15.5928391 24.4999531,15.6875059 L24.4999531,22.6562939 C27.2499766,22.4678976 30,22.2495079 32.7809542,22.1557784 L32.7809542,26.6557316 L19.812541,27.6876933 L19.812541,-5.68434189e-14 L32.7809542,-5.68434189e-14 L32.7809542,4.68741213 L24.4999531,4.68741213 L24.4999531,10.9991564 C26.3126816,10.9991564 29.0936358,10.9054269 30.749836,10.9054269 L30.749836,15.5928391 Z M4.78114163,12.9684132 L4.78114163,29.3429562 C3.09401069,29.5313525 1.59340144,29.7497422 0,30 L0,-5.68434189e-14 L4.4690224,-5.68434189e-14 L10.562377,17.0315868 L10.562377,-5.68434189e-14 L15.2497891,-5.68434189e-14 L15.2497891,28.061674 C13.5935889,28.3437998 11.906458,28.4375293 10.1246602,28.6868498 L4.78114163,12.9684132 Z">
+                        </path>
+                    </g>
+                </svg>
+            </span>
+            <div class="nav-buttons">
+                <button>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="17"
+                        color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path
+                            d="M2 12C2 13.0519 2.18046 14.0616 2.51212 15M13.0137 8.99997H21.5015M11 15H2.51212M21.5015 8.99997C20.266 5.50439 16.9323 2.99997 13.0137 2.99997C14.6146 2.99997 15.9226 6.76197 16.0091 11.5M21.5015 8.99997C21.7803 9.78864 21.9522 10.6278 22 11.5M2.51212 15C3.74763 18.4956 7.08134 21 11 21C9.45582 21 8.18412 17.4999 8.01831 13" />
+                        <path
+                            d="M2 5.29734C2 4.19897 2 3.64979 2.18738 3.22389C2.3861 2.77223 2.72861 2.40921 3.15476 2.1986C3.55661 2 4.07478 2 5.11111 2H6C7.88562 2 8.82843 2 9.41421 2.62085C10 3.2417 10 4.24095 10 6.23944V8.49851C10 9.37026 10 9.80613 9.73593 9.95592C9.47186 10.1057 9.12967 9.86392 8.4453 9.38036L8.34103 9.30669C7.84086 8.95329 7.59078 8.77658 7.30735 8.68563C7.02392 8.59468 6.72336 8.59468 6.12223 8.59468H5.11111C4.07478 8.59468 3.55661 8.59468 3.15476 8.39608C2.72861 8.18547 2.3861 7.82245 2.18738 7.37079C2 6.94489 2 6.39571 2 5.29734Z" />
+                        <path
+                            d="M22 17.2973C22 16.199 22 15.6498 21.8126 15.2239C21.6139 14.7722 21.2714 14.4092 20.8452 14.1986C20.4434 14 19.9252 14 18.8889 14H18C16.1144 14 15.1716 14 14.5858 14.6209C14 15.2417 14 16.2409 14 18.2394V20.4985C14 21.3703 14 21.8061 14.2641 21.9559C14.5281 22.1057 14.8703 21.8639 15.5547 21.3804L15.659 21.3067C16.1591 20.9533 16.4092 20.7766 16.6926 20.6856C16.9761 20.5947 17.2766 20.5947 17.8778 20.5947H18.8889C19.9252 20.5947 20.4434 20.5947 20.8452 20.3961C21.2714 20.1855 21.6139 19.8225 21.8126 19.3708C22 18.9449 22 18.3957 22 17.2973Z" />
+                    </svg>
+                    English
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="17"
+                        color="currentColor" fill="white" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9" />
+                    </svg>
+                </button>
+                <button>Sign In</button>
+            </div>
+        </nav>
+        <div class=box>
+        </div>
+        <div class="hero">
+            <span>
+                Unlimited movies,
+            </span>
+            <span>
+                shows, and more
+            </span>
+            <span>
+                Starts at ₹149. Cancel at any time.
+            </span>
+            <span>
+                Ready to watch? Enter your email to create or restart your membership.
+            </span>
+            <div class="hero-button">
+                <input type="text" placeholder="Email address">
+                <button>
+                    Get Started
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="20" color="#ffffff"
+                        fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M7 4L15.3306 10.0405C17.5565 11.6545 17.5565 12.3455 15.3306 13.9595L7 20" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+    </div>
+    <!-- <section class="first">
+        </section>
+        <section class="trend-options">
+        </section> -->
+    <div class="after-main">
+        <!-- main ke baad ke liye -->
+        <div class="after-main-contents">
+            <!-- main ke content ke liye -->
+            <div class="trend-contents">
+                <div class="trend">
+                    <span>
+                        Trending Now
+                    </span>
+                </div>
+                <div class="above-options">
+
+                    <button class="movetoright" aria-label="Next">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"
+                            color="#ffffff" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <path d="M15 6C15 6 9.00001 10.4189 9 12C8.99999 13.5812 15 18 15 18" />
+                        </svg>
+                    </button>
+                    <div class="trend-options">
+                        <div class="trend-options-list">
+                            <div class="trend-item">
+                                <div class="rank">1</div>
+                                <img src="https://occ-0-4412-3646.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABXMlNt8lRlEH5nkoYUHkzaYFsKJJvQq-3wQ4-DyYWQmKlxu9qrynyD5cNZEHPowiQL9IPEPbTSBM9B-id8nR8QPVfL1P_CQjPOqe5ZsDbekwH5AVJbhS3v4gSBXhZb4qdcE6.webp?r=e8a"
+                                    alt="">
+                            </div>
+
+                            <div class="trend-item">
+                                <div class="rank">2</div>
+                                <img src="https://occ-0-4412-3646.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABTk_B0l_BvDJ7CQuWOAax9ZKSAe65vFGUMjAee8pcvuYXDFDvcnFaF8nOEuwxBg-TFKzHTqhdD3D7zlMsXSpA_BQTHf-ouBVNdwJIJvNQzUGje4WVrnptKL5Ywqu9hV7pg3A.webp?r=f34"
+                                    alt="">
+                            </div>
+                            <div class="trend-item">
+                                <div class="rank">3</div>
+                                <img src="https://occ-0-4412-3646.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABVbXUoTNkiWeGLsVtY9HIcuwl1a3-qGoR3UlqNqTqNaSBIYjd0DYeSO0mJcKaiMaH4AYtFRuqnHeuwcxSB3sofkfoh_zn_c9A80.webp?r=0e8"
+                                    alt="">
+                            </div>
+
+                            <div class="trend-item">
+                                <div class="rank">4</div>
+                                <img src="https://occ-0-4412-3646.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABVeIHiYaDJJIysNwDA2dgsHF3DpeFf1lXUwfmyaYJGvJxptKGrreOWRiosLCEviE_yZybYWhxEPSmyxoSVNhCycRblBIR_sH38c.webp?r=902"
+                                    alt="">
+                            </div>
+                            <div class="trend-item">
+                                <div class="rank">5</div>
+                                <img src="https://occ-0-4412-3646.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABRyZw5hVzYNlj5cnTUlbq5EqtdSdsAsspntVAHNzTW-VaxaTK4A5d_0pDxPjmoxcs7O51dpWAhCpvB-1r6tBUotO4OHGYteFQzA.webp?r=32c"
+                                    alt="">
+                            </div>
+
+                            <div class="trend-item">
+                                <div class="rank">6</div>
+                                <img src="https://occ-0-4412-3646.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABd-hr2-TdXUEamf_D6vpIxJwKZnueEgjHxa05fdGIYTOXwYvXtkrUhfvtySeRKLFhR7MDZG5cNAtmb52qROa-ZKOftFckYIuFKo.webp?r=4a4"
+                                    alt="">
+                            </div>
+                            <div class="trend-item">
+                                <div class="rank">7</div>
+                                <img src="https://occ-0-4412-3646.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABTJf3e14TtZ2Z3216UaphDq5nf1SaFyC-0R59wDCSyGdNROqYPTHg8g8SU0kbcn61BMumEkghBN8r11S6_bhQvNJ4oQD4oECM-M.webp?r=e5d"
+                                    alt="">
+                            </div>
+
+                            <div class="trend-item">
+                                <div class="rank">8</div>
+                                <img src="https://occ-0-4412-3646.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABV8y885z_biaHFzOnK0KRFhkNoyKYARfacGgsrezJNn5kYOvAfIDh4J02r4QkAELJzVWJnBu7aF45OyrVslCvEb0pK7vvMUb-tlPMEB8-rMJnpjGfCCaQoxzIWjciJoT851p.webp?r=dff"
+                                    alt="">
+                            </div>
+                            <div class="trend-item">
+                                <div class="rank">9</div>
+                                <img src="https://occ-0-4412-3646.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABcMJRSmoosyBKUxL7j8_KSIq6zOElN_YF3lrTDTrRDJQvBeXA8YJ811uA4rSaBj0z3MGsMdwD8FM_kZPpWN7WNPDkue6Tbx75K0OW-Tl7za_zZSb2zhiEldT_USyxd--Ul0E.webp?r=067"
+                                    alt="">
+                            </div>
+
+                            <div class="trend-item">
+                                <div class="rank">10</div>
+                                <img src="https://occ-0-4412-3646.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABemK-aHwX63DztqbWwQ0xnYGvHYuoYkQ3l3ZIwftPjmuJxC461m-FOI7ZN_bzolsgGd_3_dbacKgr5mV292UjjEYJGCgIubIQOs.webp?r=273"
+                                    alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <button class="movetoleft" aria-label="Next">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"
+                            color="#ffffff" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <path d="M9.00005 6C9.00005 6 15 10.4189 15 12C15 13.5812 9 18 9 18" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="reasons-contents">
+            <div class="reasons">
+                <span>
+                    More reasons to join
+                </span>
+            </div>
+            <div class="real-reasons">
+                <span class="reason-grid">
+                    <p class="reason-bold">
+                        Enjoy on your TV
+                    </p>
+                    Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.
+
+                </span>
+                <span class="reason-grid">
+                    <p class="reason-bold">
+                        Download your shows to watch offline
+                    </p>
+                    Save your favourites easily and always have something to watch.
+                </span>
+                <span class="reason-grid">
+                    <p class="reason-bold">
+                        Watch everywhere
+                    </p>
+                    Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.
+                </span>
+                <span class="reason-grid">
+                    <p class="reason-bold">
+                        Create profiles for kids
+                    </p>
+                    Send kids on adventures with their favourite characters in a space made just for them —
+                    free with your membership.
+                </span>
+            </div>
+        </div>
+        <div class="faq">
+            <div class="faq-name">
+                Frequently Asked Questions
+            </div>
+            <div class="faq-options">
+                <span>What is Netflix?</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" color="currentColor"
+                    fill="white" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 4V20M20 12H4" />
+                </svg>
+            </div>
+            <div class="faq-options">
+                <span>How much does Netflix cost?</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" color="currentColor"
+                    fill="white" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 4V20M20 12H4" />
+                </svg>
+            </div>
+            <div class="faq-options">
+                <span>Where can I watch?</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" color="currentColor"
+                    fill="white" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 4V20M20 12H4" />
+                </svg>
+            </div>
+            <div class="faq-options">
+                <span>How do I cancel?</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" color="currentColor"
+                    fill="white" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 4V20M20 12H4" />
+                </svg>
+            </div>
+            <div class="faq-options">
+                <span>What can I watch on Netflix?</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" color="currentColor"
+                    fill="white" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 4V20M20 12H4" />
+                </svg>
+            </div>
+            <div class="faq-options">
+                <span>Is Netflix good for kids?</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" color="currentColor"
+                    fill="white" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 4V20M20 12H4" />
+                </svg>
+            </div>
+            <div class="join-repeat">
+                <span>
+                    Ready to watch? Enter your email to create or restart your membership.
+                </span>
+                <div class="hero-button-2">
+                    <input type="text" placeholder="Email address">
+                    <button>
+                        Get Started
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="20"
+                            color="#ffffff" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <path d="M7 4L15.3306 10.0405C17.5565 11.6545 17.5565 12.3455 15.3306 13.9595L7 20" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <footer class="footer">
+            <span class="question">
+                Questions? Call <u>000-800-999-1915</u>
+            </span>
+            <div class="footer-options">
+                <a href="faq">Faq</a>
+                <a href="Help_Center">Help Center</a>
+                <a href="Account">Account</a>
+                <a href="Media_Center">Media Center</a>
+                <a href="Investor_Relations">Investor Relations</a>
+                <a href="Jobs">Jobs</a>
+                <a href="Ways_to_Watch">Ways to Watch</a>
+                <a href="Terms_of_Use">Terms of Use</a>
+                <a href="Privacy">Privacy</a>
+                <a href="Cookie_Preferences">Cookie Preferences</a>
+                <a href="Corporate_Information">Corporate Information</a>
+                <a href="Contact_Us">Contact Us</a>
+                <a href="Speed_Test">Speed Test</a>
+                <a href="Legal_Notices">Legal Notices</a>
+                <a href="Only_on_Netflix">Only on Netflix</a>
+            </div>
+            <div class="bottom-lang">
+                <button>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="17"
+                        color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path
+                            d="M2 12C2 13.0519 2.18046 14.0616 2.51212 15M13.0137 8.99997H21.5015M11 15H2.51212M21.5015 8.99997C20.266 5.50439 16.9323 2.99997 13.0137 2.99997C14.6146 2.99997 15.9226 6.76197 16.0091 11.5M21.5015 8.99997C21.7803 9.78864 21.9522 10.6278 22 11.5M2.51212 15C3.74763 18.4956 7.08134 21 11 21C9.45582 21 8.18412 17.4999 8.01831 13" />
+                        <path
+                            d="M2 5.29734C2 4.19897 2 3.64979 2.18738 3.22389C2.3861 2.77223 2.72861 2.40921 3.15476 2.1986C3.55661 2 4.07478 2 5.11111 2H6C7.88562 2 8.82843 2 9.41421 2.62085C10 3.2417 10 4.24095 10 6.23944V8.49851C10 9.37026 10 9.80613 9.73593 9.95592C9.47186 10.1057 9.12967 9.86392 8.4453 9.38036L8.34103 9.30669C7.84086 8.95329 7.59078 8.77658 7.30735 8.68563C7.02392 8.59468 6.72336 8.59468 6.12223 8.59468H5.11111C4.07478 8.59468 3.55661 8.59468 3.15476 8.39608C2.72861 8.18547 2.3861 7.82245 2.18738 7.37079C2 6.94489 2 6.39571 2 5.29734Z" />
+                        <path
+                            d="M22 17.2973C22 16.199 22 15.6498 21.8126 15.2239C21.6139 14.7722 21.2714 14.4092 20.8452 14.1986C20.4434 14 19.9252 14 18.8889 14H18C16.1144 14 15.1716 14 14.5858 14.6209C14 15.2417 14 16.2409 14 18.2394V20.4985C14 21.3703 14 21.8061 14.2641 21.9559C14.5281 22.1057 14.8703 21.8639 15.5547 21.3804L15.659 21.3067C16.1591 20.9533 16.4092 20.7766 16.6926 20.6856C16.9761 20.5947 17.2766 20.5947 17.8778 20.5947H18.8889C19.9252 20.5947 20.4434 20.5947 20.8452 20.3961C21.2714 20.1855 21.6139 19.8225 21.8126 19.3708C22 18.9449 22 18.3957 22 17.2973Z" />
+                    </svg>
+                    English
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="17"
+                        color="currentColor" fill="white" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9" />
+                    </svg>
+                </button>
+            </div>
+            <div class="netflix-india">
+                <span>Netflix India</span>
+            </div>
+            <div class="footer-protected">
+                <span>This page is protected by Google reCAPTCHA to ensure you're not a bot.</span>
+                <a href="learn_more">Learn more.</a>
+            </div>
+        </footer>
+    </div>
 </body>
+
 </html>
